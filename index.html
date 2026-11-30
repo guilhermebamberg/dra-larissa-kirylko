@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dra. Larissa Kirylko · Links</title>
+<meta name="description" content="Rejuvenescimento facial e beleza natural. Agendamento, diagnóstico e localização da Clínica Larissa Kirylko.">
+<meta name="theme-color" content="#F7F3EC">
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<link rel="canonical" href="https://guilhermebamberg.github.io/dra-larissa-kirylko/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Dra. Larissa Kirylko">
+<meta property="og:description" content="Rejuvenescimento facial e beleza natural. Agende sua consulta.">
+<meta property="og:url" content="https://guilhermebamberg.github.io/dra-larissa-kirylko/">
+<meta property="og:image" content="https://guilhermebamberg.github.io/dra-larissa-kirylko/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="img/larissa-recorte.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F3EC; --stone:#EDE6DB; --line:#DCD2C3; --white:#FFFDFA;
+  --ink:#1E1A16; --ink-2:#5C5349; --ink-3:#8E8478; --champ:#9C7F52;
+  --serif:"Cinzel",Georgia,serif; --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.2,.75,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100svh;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:12px}
+
+/* fundo (desktop) */
+.backdrop{position:fixed;inset:0;z-index:-2;background:url(img/clinica-espera.webp) center/cover;filter:blur(30px) saturate(.6) brightness(1.1);transform:scale(1.15)}
+.backdrop::after{content:"";position:absolute;inset:0;background:rgba(247,243,236,.82)}
+
+.app{position:relative;width:100%;max-width:470px;margin:0 auto;min-height:100svh;padding:0 20px calc(36px + env(safe-area-inset-bottom));background:var(--paper)}
+@media (min-width:560px){
+  body{padding:36px 0}
+  .app{min-height:auto;border-radius:34px;box-shadow:0 50px 100px -50px rgba(30,26,22,.35),0 0 0 1px rgba(30,26,22,.06);overflow:hidden}
+}
+
+/* topo */
+.bar{display:flex;justify-content:space-between;align-items:center;padding:18px 0 6px}
+.ic-btn{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:background .3s}
+.ic-btn:hover{background:var(--white)}
+.ic-btn svg{width:17px;height:17px;stroke:var(--ink);fill:none;stroke-width:1.5}
+.lg{width:112px;aspect-ratio:1000/400;background:var(--ink);-webkit-mask:url(img/logo.webp) center/contain no-repeat;mask:url(img/logo.webp) center/contain no-repeat}
+.lang{display:flex;padding:3px;border-radius:99px;border:1px solid var(--line);position:relative}
+.lang button{position:relative;z-index:1;min-width:38px;height:36px;font-size:11px;letter-spacing:.14em;font-weight:500;color:var(--ink-3);transition:color .3s}
+.lang button[aria-pressed="true"]{color:var(--paper)}
+.lang i{position:absolute;top:3px;bottom:3px;left:3px;width:38px;border-radius:99px;background:var(--ink);transition:transform .4s var(--ease)}
+.lang.en i{transform:translateX(38px)}
+
+/* retrato */
+.hero{text-align:center;margin-top:10px}
+.arch{position:relative;width:min(76%,310px);aspect-ratio:4/4.7;margin:0 auto;opacity:0;animation:fadeUp 1s .1s var(--ease) forwards}
+.arch .bg{position:absolute;inset:0;border-radius:999px 999px 6px 6px;background:linear-gradient(180deg,#ECE4D8 0%,#F6F1E9 55%,#FFFEFB 82%);overflow:hidden}
+.arch .ring{position:absolute;inset:-9px;border-radius:999px 999px 12px 12px;border:1px solid var(--line);pointer-events:none}
+.arch img.cut{position:absolute;left:50%;bottom:0;height:92%;transform:translateX(-50%);max-width:none;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 99%);mask-image:linear-gradient(180deg,#000 72%,transparent 99%)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+.id{margin-top:24px;opacity:0;animation:fadeUp 1s .25s var(--ease) forwards}
+.id h1{font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:.04em;line-height:1.15}
+.id p{margin-top:8px;font-size:15px;color:var(--ink-2);font-weight:300;line-height:1.45}
+.id small{display:block;margin-top:10px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--champ)}
+.rule{width:36px;height:1px;background:var(--champ);margin:18px auto 0;opacity:.7}
+
+/* links */
+.links{display:flex;flex-direction:column;gap:10px;margin-top:26px}
+.it{opacity:0;animation:fadeUp .8s var(--ease) forwards}
+.it:nth-child(1){animation-delay:.4s}.it:nth-child(2){animation-delay:.48s}.it:nth-child(3){animation-delay:.56s}.it:nth-child(4){animation-delay:.64s}
+.it.done{opacity:1;animation:none}
+
+.cta{display:flex;align-items:center;gap:14px;min-height:68px;padding:10px 12px 10px 10px;border-radius:18px;background:var(--ink);color:var(--paper);transition:transform .3s var(--ease),background .3s}
+.cta:hover{background:#2B251F}
+.cta .wa{width:48px;height:48px;border-radius:13px;background:var(--paper);display:grid;place-items:center;flex:0 0 auto}
+.cta .wa svg{width:23px;height:23px;fill:var(--ink)}
+.cta .t b{display:block;font-family:var(--serif);font-weight:400;font-size:17px;letter-spacing:.05em}
+.cta .t span{display:block;font-size:12.5px;color:#BDB3A6;margin-top:2px}
+.ar{margin-left:auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;transition:transform .35s var(--ease)}
+.cta .ar{border:1px solid rgba(247,243,236,.25)}
+.ar svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6}
+.links a:hover .ar{transform:translateX(3px)}
+.links a:active{transform:scale(.985)}
+
+.card{position:relative;display:block;border-radius:18px;overflow:hidden;background:var(--white);border:1px solid var(--line);transition:transform .3s var(--ease),border-color .3s}
+.card:hover{border-color:#C9BDAB}
+.card > .ar{position:absolute;right:12px;top:12px;border:1px solid var(--line);background:var(--white);color:var(--ink)}
+
+/* diagnóstico */
+.diag{height:180px;color:#fff;background:#3a332c;border:0}
+.diag img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%;filter:saturate(.85);transition:transform 1.2s var(--ease)}
+.diag:hover img{transform:scale(1.03)}
+.diag::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(30,26,22,.86) 0%,rgba(30,26,22,.55) 55%,rgba(30,26,22,.08) 100%)}
+.diag .in{position:absolute;left:18px;top:0;bottom:0;z-index:2;display:flex;flex-direction:column;justify-content:center;max-width:62%}
+.tag{align-self:flex-start;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;padding:5px 10px;border-radius:99px;border:1px solid rgba(255,255,255,.45);color:#F2ECE3}
+.diag h2{font-family:var(--serif);font-weight:400;font-size:21px;letter-spacing:.03em;line-height:1.15;margin-top:12px}
+.diag p{font-size:12.5px;color:#DCD4C9;margin-top:7px;line-height:1.4}
+.diag > .ar{z-index:3;background:rgba(255,253,250,.92);border:0}
+.diag .lines{position:absolute;right:0;top:0;bottom:0;width:48%;z-index:2;pointer-events:none}
+.diag .lines line{stroke:#fff;stroke-width:.8;stroke-dasharray:2 5;opacity:.45}
+.diag .lines circle{fill:#fff;opacity:.7}
+
+/* imprensa */
+.press{padding:18px 56px 18px 18px}
+.press .src{display:flex;align-items:baseline;gap:10px}
+.press .src b{font-family:Georgia,serif;font-weight:700;font-size:19px;letter-spacing:-.01em;color:var(--ink)}
+.press .src b em{font-style:normal;color:#d0021b}
+.press .src span{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+.press h3{font-family:var(--serif);font-weight:400;font-size:16.5px;letter-spacing:.02em;line-height:1.35;margin-top:10px;color:var(--ink)}
+.press .rd{display:inline-block;margin-top:12px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--champ);font-weight:500;border-bottom:1px solid rgba(156,127,82,.4);padding-bottom:2px}
+
+/* localização */
+.loc{display:grid;grid-template-columns:112px 1fr;min-height:112px}
+.loc .ph{position:relative;overflow:hidden}
+.loc .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:saturate(.8)}
+.loc .tx{padding:16px 54px 16px 16px;display:flex;flex-direction:column;justify-content:center}
+.loc .tx small{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--champ);font-weight:500}
+.loc .tx b{display:block;font-family:var(--serif);font-weight:400;font-size:16px;letter-spacing:.03em;line-height:1.25;margin-top:6px}
+.loc .tx span{display:block;font-size:13px;color:var(--ink-3);margin-top:4px}
+.pin{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-22px 0 0 -15px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--ink);box-shadow:0 8px 16px -6px rgba(0,0,0,.45)}
+.pin::after{content:"";position:absolute;inset:10px;border-radius:50%;background:var(--paper)}
+
+/* redes */
+.soc{display:flex;justify-content:center;gap:10px;margin-top:26px;opacity:0;animation:fadeUp .8s .75s var(--ease) forwards}
+.soc a{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:background .3s}
+.soc a:hover{background:var(--white)}
+.soc svg{width:20px;height:20px;stroke:var(--ink);fill:none;stroke-width:1.5}
+
+footer{margin-top:28px;text-align:center;font-size:10.5px;line-height:1.75;color:var(--ink-3);letter-spacing:.03em}
+footer b{display:block;font-family:var(--serif);font-weight:400;font-size:11.5px;letter-spacing:.2em;color:var(--ink-2);margin-bottom:4px}
+
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,240%);visibility:hidden;background:var(--ink);color:var(--paper);font-size:13px;padding:12px 18px;border-radius:99px;transition:transform .45s var(--ease),visibility 0s .45s;z-index:60}
+.toast.show{transform:translate(-50%,0);visibility:visible;transition:transform .45s var(--ease)}
+
+[data-en]{transition:opacity .25s}
+.swap [data-en]{opacity:0}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .arch,.id,.it,.soc{opacity:1!important}
+}
+</style>
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<main class="app">
+  <div class="bar">
+    <button class="ic-btn" id="share" aria-label="Compartilhar"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+    <span class="lg" role="img" aria-label="Larissa Kirylko"></span>
+    <div class="lang" id="lang" role="group" aria-label="Idioma"><i></i><button aria-pressed="true" data-l="pt">PT</button><button aria-pressed="false" data-l="en">EN</button></div>
+  </div>
+
+  <section class="hero">
+    <div class="arch">
+      <div class="bg"><img class="cut" src="img/larissa-recorte.webp" alt="Dra. Larissa Kirylko"></div>
+      <span class="ring"></span>
+    </div>
+    <div class="id">
+      <h1>Dra. Larissa Kirylko</h1>
+      <p data-pt="Rejuvenescimento facial e beleza natural." data-en="Facial rejuvenation focused on natural beauty.">Rejuvenescimento facial e beleza natural.</p>
+      <small>CRM-SP 176.418</small>
+      <div class="rule"></div>
+    </div>
+  </section>
+
+  <nav class="links" aria-label="Links">
+    <a class="cta it" href="https://api.whatsapp.com/send?l=pt-BR&amp;phone=5511974439777" target="_blank" rel="noopener">
+      <span class="wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></span>
+      <span class="t"><b data-pt="Agendar consulta" data-en="Appointments">Agendar consulta</b><span data-pt="Atendimento pelo WhatsApp" data-en="Via WhatsApp">Atendimento pelo WhatsApp</span></span>
+      <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+    </a>
+
+    <a class="card diag it" href="https://form.typeform.com/to/LZESaxg8" target="_blank" rel="noopener">
+      <img src="img/retrato-clinica.webp" alt="" loading="lazy">
+      <svg class="lines" viewBox="0 0 100 190" preserveAspectRatio="none" aria-hidden="true"><line x1="50" y1="24" x2="50" y2="170"/><line x1="20" y1="58" x2="86" y2="58"/><line x1="20" y1="96" x2="86" y2="96"/><line x1="20" y1="134" x2="86" y2="134"/><circle cx="50" cy="58" r="2.2"/><circle cx="50" cy="96" r="2.2"/><circle cx="50" cy="134" r="2.2"/></svg>
+      <div class="in">
+        <span class="tag" data-pt="Questionário" data-en="Questionnaire">Questionário</span>
+        <h2 data-pt="Faça o teu diagnóstico" data-en="Get your facial assessment">Faça o teu diagnóstico</h2>
+        <p data-pt="Responda e dê o primeiro passo." data-en="Answer and take the first step.">Responda e dê o primeiro passo.</p>
+      </div>
+      <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+    </a>
+
+    <a class="card press it" href="https://vejasp.abril.com.br/coluna/terraco-paulistano/como-reynaldo-gianecchini-rejuvenesceu-o-rosto-medica-do-ator-explica" target="_blank" rel="noopener">
+      <div class="src"><b><em>veja</em> São Paulo</b><span data-pt="Na imprensa" data-en="In the press">Na imprensa</span></div>
+      <h3>Como Reynaldo Gianecchini rejuvenesceu o rosto? Médica do ator explica</h3>
+      <span class="rd" data-pt="Ler a matéria" data-en="Read the article">Ler a matéria</span>
+      <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+    </a>
+
+    <a class="card loc it" href="https://goo.gl/maps/nMSqcoMC3Ti8iT1G7" target="_blank" rel="noopener">
+      <div class="ph"><img src="img/clinica-recepcao.webp" alt="" loading="lazy"><span class="pin"></span></div>
+      <div class="tx">
+        <small data-pt="Localização" data-en="Location">Localização</small>
+        <b>Clínica Larissa Kirylko</b>
+        <span data-pt="Itaim · São Paulo · Abrir no mapa" data-en="Itaim · São Paulo · Open in maps">Itaim · São Paulo · Abrir no mapa</span>
+      </div>
+      <span class="ar"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+    </a>
+  </nav>
+
+  <div class="soc">
+    <a href="https://www.instagram.com/dra.larissakirylko/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+    <a href="https://clinicalarissakirylko.com/" target="_blank" rel="noopener" aria-label="Site da clínica"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg></a>
+    <a href="https://api.whatsapp.com/send?l=pt-BR&amp;phone=5511974439777" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-4.2A8.5 8.5 0 1 1 20.5 11.5z"/></svg></a>
+  </div>
+
+  <footer>
+    <b>The Experience of Natural Beauty</b>
+    Clínica Larissa Kirylko · CRM-SP 990.757<br>
+    <span data-pt="Responsável técnica" data-en="Medical director">Responsável técnica</span>: Dra. Larissa Kirylko · CRM-SP 176.418
+  </footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+  const app = document.querySelector('.app'), lang = document.getElementById('lang');
+  const setLang = l => {
+    app.classList.add('swap');
+    setTimeout(() => {
+      document.querySelectorAll('[data-en]').forEach(el => el.textContent = el.dataset[l]);
+      document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
+      lang.classList.toggle('en', l === 'en');
+      lang.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === l));
+      app.classList.remove('swap');
+    }, 180);
+  };
+  lang.querySelectorAll('button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
+  if ((navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+
+  document.querySelectorAll('.it').forEach(el => el.addEventListener('animationend', e => { if (e.animationName === 'fadeUp') el.classList.add('done'); }));
+  const toast = document.getElementById('toast');
+  const say = t => { toast.textContent = t; toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 2200); };
+  document.getElementById('share').addEventListener('click', async () => {
+    const data = { title: 'Dra. Larissa Kirylko', url: location.href };
+    try {
+      if (navigator.share) await navigator.share(data);
+      else { await navigator.clipboard.writeText(location.href); say(document.documentElement.lang === 'en' ? 'Link copied' : 'Link copiado'); }
+    } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>
